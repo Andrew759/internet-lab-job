@@ -5,6 +5,6 @@ namespace App\Response;
 final readonly class SuccessResponse
 {
     public function __construct(
-        public bool $success = true,
+        public string $message = "ok",
     ) {}
 }

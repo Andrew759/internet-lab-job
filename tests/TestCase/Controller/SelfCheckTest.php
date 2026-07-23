@@ -2,25 +2,25 @@
 
 namespace App\Tests\TestCase\Controller;
 
-use App\Controller\SelfCheck;
+use App\Controller\SelfCheckController;
 use App\Tests\Infrastructure\ApiTestCase;
 
 /**
- * @see SelfCheck
+ * @see SelfCheckController
  */
 final class SelfCheckTest extends ApiTestCase
 {
     public function test(): void
     {
         $this
-            ->request('GET', '/api')
+            ->request('GET', '/api/health')
             ->expectedHeader('Content-Type', 'application/json')
             ->expectedCode(200)
             ->expectedJsonContent(
                 <<<JSON
-                {
-                  "success": true
-                }
+                 {
+                    "message": "service is healthy"
+                 }
                 JSON
             );
     }

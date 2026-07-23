@@ -2,14 +2,12 @@
 
 namespace App\Tests\Infrastructure;
 
-use App\Service\Fs\FsHelper;
 use App\Tests\Infrastructure\Attribute\Skip;
 use Symfony\Bundle\FrameworkBundle\Test\WebTestCase;
 
 class ApiTestCase extends WebTestCase
 {
     private ?Connection $connection = null;
-    private ?Filesystem $filesystem = null;
 
     public static function setUpBeforeClass(): void
     {
@@ -52,13 +50,5 @@ class ApiTestCase extends WebTestCase
         $response = $client->getResponse();
 
         return new Response($response, $this);
-    }
-
-    protected function filesystem(): Filesystem
-    {
-        if ($this->filesystem === null) {
-            $this->filesystem = new Filesystem(new FsHelper());
-        }
-        return $this->filesystem;
     }
 }

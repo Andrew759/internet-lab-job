@@ -1,0 +1,6 @@
+framework:
+  rate_limiter:
+    contact_api_limiter:
+      policy: 'token_bucket'
+      limit: 5000
+      rate: { interval: '15 minutes', amount: 500 }
