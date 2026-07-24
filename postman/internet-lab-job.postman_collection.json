@@ -1,0 +1,71 @@
+{
+  "info": {
+    "_postman_id": "6b06e5da-d6a0-4582-9901-43bbce96fddf",
+    "name": "internet-lab-job",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "46698803"
+  },
+  "item": [
+    {
+      "name": "http://localhost:51234/api/health",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"hello world\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:51234/api/health",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "51234",
+          "path": [
+            "api",
+            "health"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:51234/api/contact",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"an\",\n    \"phone\": \"+79634823344\",\n    \"email\": \"andrevvelkov@gmail.com\",\n    \"comment\": \"Отличный сайт, спасибо!\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:51234/api/contact",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "51234",
+          "path": [
+            "api",
+            "contact"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

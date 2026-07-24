@@ -7,7 +7,7 @@ use OpenApi\Attributes as OA;
 final readonly class ContactResponse
 {
     public function __construct(
-        #[OA\Property(example: "Александр")]
+        #[OA\Property(example: "Андрей")]
         public string $name,
         #[OA\Property(example: "+79634823344")]
         public string $phone,
